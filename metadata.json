@@ -1,0 +1,6 @@
+{
+  "name": "دستیار زودیاک",
+  "description": "دستیار هوشمند، صوتی و آفلاین بازی مافیا سناریوی زودیاک با قابلیت توزیع نقش، مدیریت رای‌گیری، ذخیره‌سازی ابری و تحلیل استدلال‌ها با هوش مصنوعی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
